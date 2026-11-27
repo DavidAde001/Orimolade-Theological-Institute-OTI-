@@ -1,0 +1,22 @@
+{
+  "name": "Orimolade Theological Institute (OTI)",
+  "short_name": "OTI Ilorin",
+  "description": "Theological and Christian educational institution in Ilorin, Kwara State, Nigeria, affiliated with Ahmadu Bello University, Zaria.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#BE123C",
+  "lang": "en-NG",
+  "icons": [
+    {
+      "src": "/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
